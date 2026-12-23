@@ -1,4 +1,4 @@
-# RISC-V 5-Stage Pipelined Processor — UVM Verification
+# Design and UVM-Based Verification of RV32I 5-Stage Pipelined Processor
 
 A complete design and verification environment for an RV32I 5-stage pipelined processor, built from scratch in SystemVerilog with a UVM 1.2 testbench, 28 SVA properties, 19 functional covergroups, and a multi-seed regression framework.
 
